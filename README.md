@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Ewise1 — Project Banner" />
+</p>
+
 # Ewise1 — Full-Stack JavaScript Web App
 
 ## Detailed Summary
